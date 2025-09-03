@@ -1,0 +1,116 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+main {
+  display: flex;
+  /* align-items: center; */
+  justify-content: space-between;
+}
+
+h1 {
+  color: darkmagenta;
+  font-size: 35px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+p {
+  font-size: 16px;
+  font-weight: bold;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+ul {
+  line-height: 2.5em;
+  list-style-type: none;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  width: 200px;
+}
+
+nav {
+  display: flex;
+  justify-content: right;
+  align-items: normal;
+  gap: 1ch;
+  float: right;
+  font-size: 30px;
+  color: blue;
+}
+
+li {
+  font-size: 30px;
+  line-height: 1.5em;
+}
+
+footer {
+  background: black;
+  padding: 2ch;
+
+  color: white;
+  text-align: center;
+
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+}
+
+figure {
+  background-color: wheat;
+  margin: 0;
+}
+
+a {
+  text-decoration: none;
+}
+
+article {
+  display: flex;
+  flex-direction: column;
+
+  gap: 1ch;
+  padding-right: 1ch;
+}
+
+.brand {
+  font-size: 50px;
+}
+
+.sidebar {
+  /* don't know if needed */
+  width: 250px;
+  color: black;
+  display: flex;
+  flex-direction: column;
+}
+
+.button {
+  border: none;
+  color: black;
+  background-color: aqua;
+  font-size: 16px;
+  display: inline-block;
+  padding-left: 5px;
+  padding-right: 75px;
+  padding-top: 5px;
+  padding-bottom: 10px;
+  border-radius: 5px;
+  justify-content: space-between;
+  width: 100px;
+  margin: 2px;
+  font-size: 20px;
+}
+
+.testimonial {
+  background-color: wheat;
+  padding: 2ch;
+  font-style: italic;
+}
